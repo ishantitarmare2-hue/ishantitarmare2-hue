@@ -9,6 +9,11 @@
   <a href="https://streamlit.io/"><img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-12263B?style=for-the-badge&amp;logo=streamlit&amp;logoColor=FF8077"></a>
 </p>
 
+<p align="center">
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=ishantitarmare2-hue&amp;label=PROFILE%20VIEWS&amp;color=27516A&amp;style=for-the-badge">
+  <a href="https://github.com/ishantitarmare2-hue?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishantitarmare2-hue?label=Followers&amp;style=for-the-badge&amp;logo=github&amp;logoColor=62E2DA&amp;labelColor=12263B&amp;color=27516A"></a>
+</p>
+
 I’m an **AI & ML engineer** based in **Nagpur, India**. I build predictive models in Python and turn their outputs into tools people can use. My current focus is predictive maintenance for small businesses that share industrial equipment.
 
 ## Featured project · [Smart Automation](https://github.com/ishantitarmare2-hue/Predictive-Maintenance-Smart-Automation-)
