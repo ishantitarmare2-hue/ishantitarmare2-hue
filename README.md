@@ -1,29 +1,28 @@
-![Ishan Titarmare · Python developer focused on AI & ML](https://raw.githubusercontent.com/ishantitarmare2-hue/ishantitarmare2-hue/3696b02a17ab7c75b1a60b9e81000aebf19557b0/profile.svg)
+![Ishan Titarmare · AI & ML Engineer](https://raw.githubusercontent.com/ishantitarmare2-hue/ishantitarmare2-hue/866cf5bfdf2faec62108337321d95b4519832e62/profile.svg)
 
-I’m a Python developer based in **Nagpur, India**, focused on **AI & ML**. I use sensor data to predict equipment failures and explore how machine learning can help small businesses plan maintenance.
+I’m an **AI & ML engineer** based in **Nagpur, India**. I build predictive models in Python and turn their outputs into tools people can use. My current focus is predictive maintenance for small businesses that share industrial equipment.
 
-## Selected projects
+## Featured project · [Smart Automation](https://github.com/ishantitarmare2-hue/Predictive-Maintenance-Smart-Automation-)
 
-### [Saffron House](https://github.com/ishantitarmare2-hue/saffron-house)
+**Which machines are most likely to fail in the next seven days?**
 
-A diner scans a QR code, customises a dish and follows its progress. The same order appears at the right kitchen stations and on the table’s shared bill. I built the web app with Flask and PostgreSQL, and automated Android signing and releases with GitHub Actions.
+I trained a random forest on simulated equipment readings to estimate failure risk. The Streamlit dashboard helps operators prioritise inspections and divide maintenance costs based on machine usage.
 
-[Open the app](https://saffron-house-2kro.onrender.com/) · [See the interface](https://github.com/ishantitarmare2-hue/saffron-house#guest-experience) · [Latest Android release](https://github.com/ishantitarmare2-hue/saffron-house/releases/latest)
-
-### [Smart Automation](https://github.com/ishantitarmare2-hue/Predictive-Maintenance-Smart-Automation-)
-
-How can small businesses plan maintenance when they share equipment? This project uses simulated sensor and usage data to estimate the risk of a machine failing within seven days. A Streamlit dashboard brings those estimates together with maintenance schedules and usage-based cost sharing.
-
-[Explore the dashboard code](https://github.com/ishantitarmare2-hue/Predictive-Maintenance-Smart-Automation-/blob/main/app.py) · [See how the random forest is trained](https://github.com/ishantitarmare2-hue/Predictive-Maintenance-Smart-Automation-/blob/main/train_model.py)
-
-## Machine learning coursework
-
-In [ML Webinar](https://github.com/ishantitarmare2-hue/ML_Webinar), I work through data cleaning, feature preparation and model evaluation. One exercise uses [34 used-phone listings](https://github.com/ishantitarmare2-hue/ML_Webinar/tree/main/phone_price_predictor) to explore how well linear regression can estimate a resale price.
-
-## Tools I use
-
-| Area | Technologies |
+| Stage | Approach |
 | --- | --- |
-| Web & databases | Python, Flask, JavaScript, PostgreSQL, SQLite |
-| Data & modelling | pandas, NumPy, scikit-learn, Plotly, Streamlit |
-| Android & deployment | Java, Android SDK, GitHub Actions, Docker, Render, Neon |
+| Data | Generate labelled sensor and usage records with NumPy and pandas |
+| Training | Fit 300 decision trees with balanced class weights in scikit-learn |
+| Evaluation | Preserve the failure rate in an 80/20 split and measure ROC-AUC on the held-out data |
+| Application | Display risk estimates and maintenance schedules with Streamlit and Plotly |
+
+[Data generator](https://github.com/ishantitarmare2-hue/Predictive-Maintenance-Smart-Automation-/blob/main/generate_data.py) · [Model training and evaluation](https://github.com/ishantitarmare2-hue/Predictive-Maintenance-Smart-Automation-/blob/main/train_model.py) · [Dashboard code](https://github.com/ishantitarmare2-hue/Predictive-Maintenance-Smart-Automation-/blob/main/app.py)
+
+## More work
+
+**[Used-phone price prediction](https://github.com/ishantitarmare2-hue/ML_Webinar/tree/main/phone_price_predictor) · ML coursework**  
+A regression exercise using 34 used-phone listings. I explored categorical encoding, feature scaling and how to interpret mean absolute error in the context of resale prices.
+
+**[Saffron House](https://github.com/ishantitarmare2-hue/saffron-house) · Software engineering**  
+A restaurant ordering system that connects diners, kitchen staff and the front desk. I built the app with Python, Flask and PostgreSQL and automated signed Android releases with GitHub Actions.
+
+[Open Saffron House](https://saffron-house-2kro.onrender.com/) · [Android releases](https://github.com/ishantitarmare2-hue/saffron-house/releases/latest) · [More ML exercises](https://github.com/ishantitarmare2-hue/ML_Webinar)
