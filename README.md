@@ -1,6 +1,6 @@
-![Ishan Titarmare · Python developer working on web applications and machine learning](./profile.svg)
+![Ishan Titarmare · Python developer focused on AI & ML](./profile.svg?v=2)
 
-I’m a Python developer based in **Nagpur, India**. I like building tools that help people decide what to do next, whether that’s finding the next order to prepare or choosing which machine to inspect first.
+I’m a Python developer based in **Nagpur, India**, focused on **AI & ML**. I use sensor data to predict equipment failures and explore how machine learning can help small businesses plan maintenance.
 
 ## Selected projects
 
