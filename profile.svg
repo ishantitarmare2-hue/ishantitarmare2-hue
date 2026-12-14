@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="242" viewBox="0 0 1120 242" role="img" aria-labelledby="title">
+  <title id="title">Ishan Titarmare — Python developer, web applications and machine learning</title>
+  <defs>
+    <linearGradient id="ink"><stop stop-color="#101c32"/><stop offset="1" stop-color="#0b303c"/></linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.2" fill="#86d6d6" opacity=".32"/></pattern>
+    <clipPath id="card"><rect width="1120" height="242" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1120" height="242" fill="url(#ink)"/>
+    <rect x="627" width="510" height="242" fill="url(#grid)"/>
+    <g fill="none" stroke="#5be2ca" stroke-width="1.8">
+      <path opacity="0.30" d="M598 222 C700 222 724 48 827 124 S1000 254 1155 42"/>
+      <path opacity="0.33" d="M598 219 C700 220 724 56 827 128 S1000 236 1155 46"/>
+      <path opacity="0.37" d="M598 216 C700 218 724 64 827 132 S1000 218 1155 50"/>
+      <path opacity="0.41" d="M598 213 C700 216 724 72 827 136 S1000 200 1155 54"/>
+      <path opacity="0.44" d="M598 210 C700 214 724 80 827 140 S1000 182 1155 58"/>
+      <path opacity="0.47" d="M598 207 C700 212 724 88 827 144 S1000 164 1155 62"/>
+      <path opacity="0.51" d="M598 204 C700 210 724 96 827 148 S1000 146 1155 66"/>
+      <path opacity="0.55" d="M598 201 C700 208 724 104 827 152 S1000 128 1155 70"/>
+      <path opacity="0.58" d="M598 198 C700 206 724 112 827 156 S1000 110 1155 74"/>
+      <path opacity="0.61" d="M598 195 C700 204 724 120 827 160 S1000 92 1155 78"/>
+      <path opacity="0.65" d="M598 192 C700 202 724 128 827 164 S1000 74 1155 82"/>
+      <path opacity="0.69" d="M598 189 C700 200 724 136 827 168 S1000 56 1155 86"/>
+      <path opacity="0.72" d="M598 186 C700 198 724 144 827 172 S1000 38 1155 90"/>
+      <path opacity="0.76" d="M598 183 C700 196 724 152 827 176 S1000 20 1155 94"/>
+      <path opacity="0.79" d="M598 180 C700 194 724 160 827 180 S1000 2 1155 98"/>
+      <path opacity="0.82" d="M598 177 C700 192 724 168 827 184 S1000 -16 1155 102"/>
+      <path opacity="0.86" d="M598 174 C700 190 724 176 827 188 S1000 -34 1155 106"/>
+      <path opacity="0.90" d="M598 171 C700 188 724 184 827 192 S1000 -52 1155 110"/>
+    </g>
+    <path d="M644 156L741 84L825 105L938 45L1035 74L1140 12" stroke="#ffc775" stroke-width="2.6" fill="none"/>
+    <g stroke="#ffc775" fill="#10283a" stroke-width="3"><circle cx="644" cy="156" r="5"/><circle cx="741" cy="84" r="6"/><circle cx="825" cy="105" r="6"/><circle cx="938" cy="45" r="7" fill="#ffc775"/><circle cx="1035" cy="74" r="6"/></g>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <rect x="50" y="49" width="32" height="4" rx="2" fill="#ffc775"/>
+      <text x="98" y="59" font-size="21" font-weight="700" letter-spacing="4" fill="#86e8d3">PYTHON DEVELOPER</text>
+      <text x="46" y="139" font-size="72" font-weight="700" letter-spacing="-3" fill="#f8fbff">Ishan Titarmare</text>
+      <text x="50" y="192" font-size="28" fill="#cfdeed">Web applications &amp; machine learning</text>
+    </g>
+  </g>
+</svg>
