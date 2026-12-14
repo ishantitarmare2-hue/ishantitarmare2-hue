@@ -22,8 +22,8 @@ for day, count in days:
 
 teal, gold = "#62E2DA", "#FFBF69"
 span = f"{days[0][0]:%d %b %Y} – {end:%d %b %Y}"
-out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 422" font-family="DejaVu Sans, sans-serif">',
-       f'<title>Weekly contributions and animated calendar, {span}</title>',
+out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 648" font-family="DejaVu Sans, sans-serif">',
+       f'<title>Weekly contributions, animated calendar and personal records, {span}</title>',
        '<defs><linearGradient id="area" x2="0" y2="1"><stop stop-color="#62E2DA" stop-opacity=".45"/><stop offset="1" stop-color="#62E2DA" stop-opacity=".02"/></linearGradient></defs>']
 add = out.append
 
@@ -93,7 +93,35 @@ add('<clipPath id="box"><rect x="26" y="284" width="846" height="112"/></clipPat
 for i in reversed(range(6)):
     delay = round(i * seconds / frames, 4)
     add(f'<rect width="13" height="13" rx="4" fill="{gold}" opacity="{1-i*.115:.3f}" transform="translate({282-i*16} 332)" style="animation:glide {seconds}s linear {delay}s infinite backwards"/>')
-add("</g></svg>")
+add("</g>")
+
+# Personal records over the same calendar window as the graph.
+longest = current = 0
+for _, count in days:
+    current = current + 1 if count else 0
+    longest = max(longest, current)
+
+add('<rect x="1" y="434" width="898" height="212" rx="12" fill="#12263B" stroke="#27516A"/>')
+label(26, 471, "Contribution trophies", 21, teal)
+label(872, 470, span, 16, anchor="end")
+add('<path d="M300 495v127M600 495v127" stroke="#27516A"/>')
+cup = ('<path d="M-14 -14h28v8a14 14 0 0 1-28 0Z" fill="#FFBF69"/>'
+       '<path d="M-14 -10h-7q0 14 12 14M14 -10h7q0 14-12 14M0 8v8m-10 1h20"/>'
+       '<path d="M0 -11 2 -7 7 -6 3 -3 4 2 0 0-4 2-3 -3-7 -6-2 -7Z" fill="#12263B" stroke="none"/>')
+medal = ('<path d="M-4 -2-14 -17h9l5 8 5-8h9L4-2" stroke="#62E2DA"/>'
+         '<circle cy="7" r="12" fill="#FFBF69"/><path d="M-5 7l4 4 6-8" stroke="#12263B"/>')
+calendar_icon = ('<rect x="-17" y="-14" width="34" height="31" rx="5"/>'
+                 '<path d="M-16 -5h32M-9 -18v8M9 -18v8"/><path d="M-7 5l5 5 9-10" stroke="#62E2DA"/>')
+records = [
+    (150, cup, max(n for _, n in days), "Contributions in one day"),
+    (450, medal, longest, "Longest streak in days"),
+    (750, calendar_icon, sum(n > 0 for _, n in days), "Active days"),
+]
+for x, icon, value, caption in records:
+    add(f'<g transform="translate({x} 521)" stroke="{gold}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">{icon}</g>')
+    label(x, 585, value, 36, teal, "middle")
+    label(x, 614, caption, 17, anchor="middle")
+add("</svg>")
 svg = "\n".join(out)
 ET.fromstring(svg)
 print(svg)
