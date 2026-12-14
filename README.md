@@ -35,3 +35,13 @@ A regression exercise using 34 used-phone listings. I explored categorical encod
 A restaurant ordering system that connects diners, kitchen staff and the front desk. I built the app with Python, Flask and PostgreSQL and automated signed Android releases with GitHub Actions.
 
 [Open Saffron House](https://saffron-house-2kro.onrender.com/) · [Android releases](https://github.com/ishantitarmare2-hue/saffron-house/releases/latest) · [More ML exercises](https://github.com/ishantitarmare2-hue/ML_Webinar)
+
+## GitHub activity
+
+<p align="center">
+  <img width="49%" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ishantitarmare2-hue&amp;bg_color=12263B&amp;title_color=62E2DA&amp;text_color=F2F6FF&amp;border_color=27516A&amp;border_radius=12&amp;show_icons=true&amp;icon_color=FFBF69&amp;ring_color=FFBF69&amp;custom_title=GitHub%20Stats&amp;rank_icon=github&amp;hide=issues&amp;card_width=495">
+  <img width="49%" alt="Most used languages across public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ishantitarmare2-hue&amp;bg_color=12263B&amp;title_color=62E2DA&amp;text_color=F2F6FF&amp;border_color=27516A&amp;border_radius=12&amp;layout=compact&amp;langs_count=6&amp;card_width=495">
+</p>
+<p align="center">
+  <img width="495" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=ishantitarmare2-hue&amp;background=12263B&amp;border=27516A&amp;stroke=27516A&amp;ring=FFBF69&amp;fire=FFBF69&amp;currStreakNum=F2F6FF&amp;sideNums=F2F6FF&amp;currStreakLabel=62E2DA&amp;sideLabels=62E2DA&amp;dates=C3D3E2&amp;border_radius=12">
+</p>
