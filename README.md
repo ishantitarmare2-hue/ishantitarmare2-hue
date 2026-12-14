@@ -1,5 +1,14 @@
 ![Ishan Titarmare · AI & ML Engineer](https://raw.githubusercontent.com/ishantitarmare2-hue/ishantitarmare2-hue/866cf5bfdf2faec62108337321d95b4519832e62/profile.svg)
 
+<p align="center">
+  <a href="https://www.python.org/"><img alt="Python" src="https://img.shields.io/badge/Python-12263B?style=for-the-badge&amp;logo=python&amp;logoColor=FFD35C"></a>
+  <a href="https://numpy.org/"><img alt="NumPy" src="https://img.shields.io/badge/NumPy-12263B?style=for-the-badge&amp;logo=numpy&amp;logoColor=75C8FF"></a>
+  <a href="https://pandas.pydata.org/"><img alt="Pandas" src="https://img.shields.io/badge/Pandas-12263B?style=for-the-badge&amp;logo=pandas&amp;logoColor=CBB1FF"></a>
+  <a href="https://scikit-learn.org/stable/"><img alt="Scikit-learn" src="https://img.shields.io/badge/Scikit--learn-12263B?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=FFB65C"></a>
+  <a href="https://plotly.com/python/"><img alt="Plotly" src="https://img.shields.io/badge/Plotly-12263B?style=for-the-badge&amp;logo=plotly&amp;logoColor=62E2DA"></a>
+  <a href="https://streamlit.io/"><img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-12263B?style=for-the-badge&amp;logo=streamlit&amp;logoColor=FF8077"></a>
+</p>
+
 I’m an **AI & ML engineer** based in **Nagpur, India**. I build predictive models in Python and turn their outputs into tools people can use. My current focus is predictive maintenance for small businesses that share industrial equipment.
 
 ## Featured project · [Smart Automation](https://github.com/ishantitarmare2-hue/Predictive-Maintenance-Smart-Automation-)
