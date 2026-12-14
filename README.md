@@ -53,4 +53,4 @@ A restaurant ordering system that connects diners, kitchen staff and the front d
 
 ## Trophies & achievements
 
-![Weekly contributions, animated snake and personal GitHub records updated daily](https://raw.githubusercontent.com/ishantitarmare2-hue/ishantitarmare2-hue/main/contributions.svg)
+![Weekly contributions, animated snake and personal GitHub records updated daily](https://raw.githubusercontent.com/ishantitarmare2-hue/ishantitarmare2-hue/main/contributions.svg?layout=trophies)
