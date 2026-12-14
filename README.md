@@ -45,3 +45,5 @@ A restaurant ordering system that connects diners, kitchen staff and the front d
 <p align="center">
   <img width="495" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=ishantitarmare2-hue&amp;background=12263B&amp;border=27516A&amp;stroke=27516A&amp;ring=FFBF69&amp;fire=FFBF69&amp;currStreakNum=F2F6FF&amp;sideNums=F2F6FF&amp;currStreakLabel=62E2DA&amp;sideLabels=62E2DA&amp;dates=C3D3E2&amp;border_radius=12">
 </p>
+
+![Weekly GitHub contributions and animated snake through 15 December 2026](https://raw.githubusercontent.com/ishantitarmare2-hue/ishantitarmare2-hue/bcc2e5082fd1d54e5a1cc52c0747b96f528b25ea/contributions.svg)
