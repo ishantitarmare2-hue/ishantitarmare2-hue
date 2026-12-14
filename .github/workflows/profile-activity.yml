@@ -1,0 +1,37 @@
+name: Refresh contribution graphics
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 2 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile-activity.yml'
+      - 'scripts/contributions.py'
+
+permissions:
+  contents: write
+concurrency: refresh-profile-graphic
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Read calendar and renderer
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/contents/scripts/contributions.py?ref=$GITHUB_SHA" -H 'Accept: application/vnd.github.raw+json' > render.py
+          gh api graphql -F login="$GITHUB_REPOSITORY_OWNER" -f query='query($login:String!){user(login:$login){contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}}}' > calendar.json
+      - name: Generate and validate the SVG
+        run: python3 render.py < calendar.json > contributions.svg
+      - name: Update only the profile graphic when it changes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          target="repos/$GITHUB_REPOSITORY/contents/contributions.svg"
+          sha=$(gh api "$target?ref=main" --jq .sha)
+          if [ "$(git hash-object contributions.svg)" != "$sha" ]; then
+            base64 -w0 contributions.svg | gh api -X PUT "$target" -f branch=main -f sha="$sha" -f message='Refresh weekly activity and contribution snake' -F content=@- --jq .commit.html_url
+          fi
