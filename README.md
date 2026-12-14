@@ -1,4 +1,4 @@
-![Ishan Titarmare · Python developer focused on AI & ML](./profile.svg?v=2)
+![Ishan Titarmare · Python developer focused on AI & ML](https://raw.githubusercontent.com/ishantitarmare2-hue/ishantitarmare2-hue/3696b02a17ab7c75b1a60b9e81000aebf19557b0/profile.svg)
 
 I’m a Python developer based in **Nagpur, India**, focused on **AI & ML**. I use sensor data to predict equipment failures and explore how machine learning can help small businesses plan maintenance.
 
